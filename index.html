@@ -1,0 +1,1747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ogoshi Jeremiah Ogiri | Cinematographer & Director</title>
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-milk: #FAF7F2;
+      --surface-cream: #F3ECE2;
+      --surface-card: #EAE1D5;
+      --border-subtle: rgba(43, 31, 26, 0.12);
+      --text-brown: #241A15;
+      --text-muted: #6E5E55;
+      --accent-clay: #8C593E;
+      --accent-deep: #160F0C;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-milk);
+      color: var(--text-brown);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .quote-font {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      color: var(--accent-deep);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: opacity 0.2s ease;
+    }
+
+    a:hover {
+      opacity: 0.75;
+    }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    section {
+      padding: 96px 0;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(250, 247, 242, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      z-index: 100;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+    }
+
+    .brand-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-subtle);
+      color: var(--accent-deep);
+      padding: 8px 12px;
+      border-radius: 4px;
+      font-size: 1.15rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 120px 0 100px;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      font-size: 0.85rem;
+      color: var(--accent-clay);
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .hero-title {
+      font-size: clamp(2.3rem, 5.5vw, 4.4rem);
+      line-height: 1.15;
+      margin-bottom: 24px;
+      max-width: 900px;
+      margin-inline: auto;
+    }
+
+    .hero-tagline {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 30px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      font-weight: 500;
+      cursor: pointer;
+      display: inline-block;
+      transition: all 0.25s ease;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-deep);
+      color: var(--bg-milk);
+      border: 1px solid var(--accent-deep);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-clay);
+      border-color: var(--accent-clay);
+      opacity: 1;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--accent-deep);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-deep);
+      opacity: 1;
+    }
+
+    .section-eyebrow {
+      text-transform: uppercase;
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
+      color: var(--accent-clay);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .section-heading {
+      font-size: clamp(1.75rem, 3.5vw, 2.2rem);
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    /* About Section & CEO Gallery */
+    .bio-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 60px;
+      align-items: start;
+      margin-bottom: 64px;
+    }
+
+    .bio-main-portrait {
+      background: var(--surface-card);
+      border-radius: 6px;
+      height: 520px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .bio-main-portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+    }
+
+    .bio-content p {
+      margin-bottom: 20px;
+      color: var(--text-brown);
+      font-size: 1.02rem;
+      font-weight: 300;
+    }
+
+    .founder-quote {
+      margin-top: 32px;
+      padding-left: 20px;
+      border-left: 2px solid var(--accent-clay);
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-style: italic;
+      color: var(--text-brown);
+    }
+
+    .ceo-photo-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .ceo-strip-item {
+      height: 320px;
+      background: var(--surface-card);
+      border-radius: 6px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .ceo-strip-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.4s ease;
+    }
+
+    .ceo-strip-item:hover img {
+      transform: scale(1.04);
+    }
+
+    /* --------------------------------------------------
+       SLIDER ARCHITECTURE (PERMANENT CONTROLS)
+       -------------------------------------------------- */
+    .portfolio-section {
+      background-color: var(--surface-cream);
+    }
+
+    .section-header {
+      margin-bottom: 56px;
+      text-align: center;
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+      gap: 36px;
+    }
+
+    .work-card {
+      background: var(--bg-milk);
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .work-hidden-item {
+      display: none;
+    }
+
+    .project-media-slider {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 ratio */
+      background: #000;
+      overflow: hidden;
+    }
+
+    .media-slides-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .media-item {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+
+    .media-item.active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 1;
+    }
+
+    .media-item img,
+    .media-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .media-item iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    /* Navigation Arrows */
+    .slider-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(22, 15, 12, 0.72);
+      color: var(--bg-milk);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      opacity: 1;
+      transition: background 0.2s ease, transform 0.2s ease;
+      user-select: none;
+    }
+
+    .slider-btn:hover {
+      background: var(--accent-clay);
+      border-color: var(--accent-clay);
+      transform: translateY(-50%) scale(1.08);
+    }
+
+    .slider-btn.prev { left: 14px; }
+    .slider-btn.next { right: 14px; }
+
+    /* Dots */
+    .slider-dots {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      gap: 6px;
+      z-index: 10;
+    }
+
+    .slider-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.45);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .slider-dot.active {
+      width: 20px;
+      border-radius: 4px;
+      background: var(--bg-milk);
+    }
+
+    .work-meta {
+      padding: 24px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .work-tag-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .work-role {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent-clay);
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .work-year {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .work-title {
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+    }
+
+    .work-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 300;
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .work-award {
+      margin-top: auto;
+      display: inline-block;
+      font-size: 0.78rem;
+      color: var(--accent-clay);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    /* --------------------------------------------------
+       BTS COMPLETE ARCHIVE GRID & LIGHTBOX
+       -------------------------------------------------- */
+    .bts-section {
+      background-color: var(--bg-milk);
+    }
+
+    .bts-archive-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 18px;
+    }
+
+    .bts-thumb {
+      position: relative;
+      height: 260px;
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface-card);
+      border: 1px solid var(--border-subtle);
+      cursor: pointer;
+    }
+
+    .bts-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+      display: block;
+    }
+
+    .bts-thumb:hover img {
+      transform: scale(1.06);
+    }
+
+    .bts-hidden-item {
+      display: none;
+    }
+
+    /* Lightbox Modal */
+    .cinema-lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 10, 8, 0.96);
+      backdrop-filter: blur(16px);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .cinema-lightbox.active {
+      display: flex;
+      opacity: 1;
+    }
+
+    .lightbox-content {
+      position: relative;
+      max-width: 92vw;
+      max-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .lightbox-content img {
+      max-width: 92vw;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 12px 48px rgba(0,0,0,0.5);
+    }
+
+    .lightbox-counter {
+      position: absolute;
+      top: 24px;
+      left: 24px;
+      color: var(--bg-milk);
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
+      opacity: 0.7;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 24px;
+      color: var(--bg-milk);
+      font-size: 2.2rem;
+      cursor: pointer;
+      opacity: 0.8;
+      transition: opacity 0.2s ease;
+    }
+
+    .lightbox-close:hover {
+      opacity: 1;
+      color: var(--accent-clay);
+    }
+
+    .lightbox-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--bg-milk);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      z-index: 10000;
+    }
+
+    .lightbox-nav-btn:hover {
+      background: var(--accent-clay);
+      border-color: var(--accent-clay);
+    }
+
+    .lightbox-nav-btn.prev { left: 28px; }
+    .lightbox-nav-btn.next { right: 28px; }
+
+    /* --------------------------------------------------
+       EXACT SIZING PUBLICATION ARCHITECTURE (PORTRAIT 3:4)
+       -------------------------------------------------- */
+    .press-section {
+      background-color: var(--surface-cream);
+    }
+
+    .publication-container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .publication-viewer-card {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      max-height: 860px;
+      background: #191311;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 16px 48px rgba(22, 15, 12, 0.16);
+    }
+
+    .publication-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .publication-slide.active {
+      opacity: 1;
+      visibility: visible;
+      z-index: 1;
+    }
+
+    .publication-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      padding: 12px;
+    }
+
+    .publication-footer-tag {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(to top, rgba(22, 15, 12, 0.95) 0%, rgba(22, 15, 12, 0.7) 60%, transparent 100%);
+      padding: 24px 20px 28px;
+      color: var(--bg-milk);
+      z-index: 5;
+      text-align: center;
+    }
+
+    .pub-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .pub-sub {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #D6A88B;
+    }
+
+    /* Capabilities / Personal Engagements */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .service-card {
+      background-color: var(--surface-cream);
+      padding: 32px 24px;
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .service-num {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent-clay);
+      font-size: 1.1rem;
+      margin-bottom: 14px;
+    }
+
+    .service-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    /* Contact Section */
+    .contact-card {
+      background-color: var(--accent-deep);
+      color: var(--bg-milk);
+      padding: 72px 56px;
+      border-radius: 8px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .contact-card h2 {
+      color: var(--bg-milk);
+      font-size: clamp(1.85rem, 4vw, 2.5rem);
+      margin-bottom: 18px;
+    }
+
+    .contact-card p {
+      color: rgba(250, 247, 242, 0.75);
+      font-weight: 300;
+      font-size: 1rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .contact-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 16px 24px;
+      border-radius: 4px;
+      color: var(--bg-milk);
+      font-size: 0.95rem;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: background 0.2s ease;
+      word-break: break-word;
+    }
+
+    .contact-link:hover {
+      background: rgba(255, 255, 255, 0.14);
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      padding: 48px 0;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .footer-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    /* --------------------------------------------------
+       MOBILE & TABLET RESPONSIVENESS
+       -------------------------------------------------- */
+    @media (max-width: 900px) {
+      .mobile-menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: calc(100% + 20px);
+        left: -28px;
+        right: -28px;
+        background: var(--bg-milk);
+        padding: 24px 28px;
+        gap: 18px;
+        border-bottom: 1px solid var(--border-subtle);
+        box-shadow: 0 16px 32px rgba(22, 15, 12, 0.08);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .bio-layout, .contact-card {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .ceo-photo-strip {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+
+      .ceo-strip-item {
+        height: 240px;
+      }
+
+      .contact-card {
+        padding: 44px 28px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      section {
+        padding: 64px 0;
+      }
+
+      .brand-logo {
+        font-size: 1.05rem;
+      }
+
+      .nav-links {
+        left: -20px;
+        right: -20px;
+        padding: 20px;
+      }
+
+      .hero {
+        padding: 72px 0 64px;
+      }
+
+      .hero-eyebrow {
+        font-size: 0.75rem;
+        letter-spacing: 0.14em;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+      }
+
+      .btn {
+        width: 100%;
+        padding: 14px 20px;
+      }
+
+      .bio-main-portrait {
+        height: 380px;
+      }
+
+      .bio-layout {
+        margin-bottom: 36px;
+      }
+
+      .ceo-photo-strip {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .ceo-strip-item {
+        height: 300px;
+      }
+
+      .section-header {
+        margin-bottom: 36px;
+      }
+
+      .work-grid {
+        gap: 24px;
+      }
+
+      .work-meta {
+        padding: 20px 18px;
+      }
+
+      .work-title {
+        font-size: 1.2rem;
+      }
+
+      .slider-btn {
+        width: 34px;
+        height: 34px;
+      }
+
+      .slider-btn.prev { left: 10px; }
+      .slider-btn.next { right: 10px; }
+
+      .bts-archive-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+
+      .bts-thumb {
+        height: 170px;
+      }
+
+      .lightbox-nav-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.1rem;
+      }
+      .lightbox-nav-btn.prev { left: 10px; }
+      .lightbox-nav-btn.next { right: 10px; }
+
+      .publication-footer-tag {
+        padding: 20px 14px 26px;
+      }
+
+      .pub-title {
+        font-size: 0.95rem;
+      }
+
+      .pub-sub {
+        font-size: 0.68rem;
+      }
+
+      .contact-card {
+        padding: 36px 20px;
+        gap: 28px;
+      }
+
+      .contact-link {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: 14px 18px;
+        font-size: 0.9rem;
+      }
+
+      .footer-flex {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="brand-logo">OGOSHI JEREMIAH OGIRI</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation" aria-expanded="false">☰</button>
+        <div class="nav-links" id="navLinks">
+          <a href="#about">About</a>
+          <a href="#work">Signature Work</a>
+          <a href="#bts">On Set / BTS</a>
+          <a href="#press">Press</a>
+          <a href="#offerings">Engagements</a>
+          <a href="#contact">Inquire</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-eyebrow">C.E.O & Founder — Jazzy Media Productions</div>
+      <h1 class="hero-title">Ogoshi Jeremiah Ogiri</h1>
+      <p class="hero-tagline">“I collect pieces of the world and call it cinema.”</p>
+      <div class="hero-actions">
+        <a href="#work" class="btn btn-primary">Selected Works</a>
+        <a href="#about" class="btn btn-outline">Meet The Director</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & 4-Photo CEO Showcase -->
+  <section id="about">
+    <div class="container">
+      <div class="bio-layout">
+        <!-- CEO Photo 1: Primary Studio Portrait -->
+        <div class="bio-main-portrait">
+          <img src="media/jazzy pictures/j1.jpeg" alt="Ogoshi Jeremiah Ogiri - C.E.O & Founder">
+        </div>
+
+        <!-- Bio Content -->
+        <div class="bio-content">
+          <div class="section-eyebrow">The Founder's Journey</div>
+          <h2 class="section-heading">Visual stories crafted with emotional realism.</h2>
+          <p>
+            Jeremiah Ogoshi is a filmmaker and cinematographer whose creative journey is rooted in a fascination with the way images can preserve people, places, emotions, and moments that might otherwise be forgotten.
+          </p>
+          <p>
+            His path into media production grew from a desire not simply to make videos, but to understand how visual language can shape the way an audience experiences a story. In 2025, Jeremiah founded <strong>Jazzy Media Productions</strong> as a vehicle to produce work with a deeper identity and purpose across commercial film, music videos, narrative shorts, and documentary works.
+          </p>
+          <div class="founder-quote">
+            “Whatever production it may be, I want the camera to disappear—to leave behind images that feel intimate, honest, and deeply human.”
+          </div>
+        </div>
+      </div>
+
+      <!-- CEO Photos 2, 3, & 4: Supporting Gallery Strip -->
+      <div class="ceo-photo-strip">
+        <div class="ceo-strip-item">
+          <img src="media/jazzy pictures/j2.jpeg" alt="Jeremiah Ogoshi Directing on Set">
+        </div>
+
+        <div class="ceo-strip-item">
+          <img src="media/jazzy pictures/j3.jpeg" alt="Jeremiah Ogoshi Vision & Framework">
+        </div>
+
+        <div class="ceo-strip-item">
+          <img src="media/jazzy pictures/j4.jpeg" alt="Jeremiah Ogoshi Executive & Color Craft">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Projects (3 Visible + 2 Hidden Behind Toggle) -->
+  <section id="work" class="portfolio-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Selected Filmography</div>
+        <h2 class="section-heading">Directorial & Cinematography Works</h2>
+      </div>
+
+      <div class="work-grid" id="workArchiveGrid">
+        
+        <!-- Project 01: BREAKING THE CYCLE -->
+        <div class="work-card">
+          <div class="project-media-slider js-slider" data-interval="6000">
+            <div class="media-slides-container">
+              <div class="media-item active">
+                <iframe 
+                  src="https://www.youtube.com/embed/LWhmJWC5tyo" 
+                  title="BREAKING THE CYCLE Trailer" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  referrerpolicy="strict-origin-when-cross-origin" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="media-item">
+                <img src="media/breaking the cycle/Documentry.PNG" alt="Breaking The Cycle Poster">
+              </div>
+              <div class="media-item">
+                <img src="media/breaking the cycle/Documentry 3.2.PNG" alt="Breaking The Cycle Visual 2">
+              </div>
+              <div class="media-item">
+                <img src="media/breaking the cycle/EAC97B42-CA18-4150-8850-C92694BFC66B.JPG" alt="Breaking The Cycle Still">
+              </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous Media">←</button>
+            <button class="slider-btn next" aria-label="Next Media">→</button>
+            <div class="slider-dots"></div>
+          </div>
+          <div class="work-meta">
+            <div class="work-tag-row">
+              <span class="work-role">Director • DP • Editor • Producer</span>
+              <span class="work-year">2026</span>
+            </div>
+            <h3 class="work-title">BREAKING THE CYCLE DOC FILM</h3>
+            <p class="work-desc">
+              Breaking the Cycle explores how communities in Nguru, Yobe State, confront unsafe water, poor sanitation, and neglected tropical diseases through community-led WASH interventions. The film documents the people, challenges, and collective action behind the effort to build healthier, safer, and more dignified communities.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 02: TEMI — Ziza & Chevvo -->
+        <div class="work-card">
+          <div class="project-media-slider js-slider" data-interval="5000">
+            <div class="media-slides-container">
+              <div class="media-item active">
+                <iframe 
+                  src="https://www.youtube.com/embed/67pRoz_e3_0?si=xu-tIhJCk7K8XBdM" 
+                  title="TEMI — Ziza & Chevvo" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  referrerpolicy="strict-origin-when-cross-origin" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous Media">←</button>
+            <button class="slider-btn next" aria-label="Next Media">→</button>
+            <div class="slider-dots"></div>
+          </div>
+          <div class="work-meta">
+            <div class="work-tag-row">
+              <span class="work-role">Director • DP • Editor • Producer</span>
+              <span class="work-year">2025</span>
+            </div>
+            <h3 class="work-title">TEMI — Ziza & Chevvo</h3>
+            <p class="work-desc">
+              A visually intimate exploration of unseen love, emotional distance, and presence without recognition through a restrained cinematic narrative. The result was a nostalgic and emotionally immersive music video that transformed performance into a deeply human story of connection and longing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 03: THE DROP — Streets Echo -->
+        <div class="work-card">
+          <div class="project-media-slider js-slider" data-interval="4500">
+            <div class="media-slides-container">
+              <div class="media-item active">
+                <img src="media/the drop/C0466.00_00_02_00.Still002.jpeg" alt="The Drop Title Still">
+              </div>
+              <div class="media-item">
+                <img src="media/the drop/C0466.00_00_12_16.Still001.jpeg" alt="The Drop Car Interior Still">
+              </div>
+              <div class="media-item">
+                <img src="media/the drop/C0466.00_00_44_17.Still003.jpeg" alt="The Drop Street Scene Still">
+              </div>
+              <div class="media-item">
+                <img src="media/the drop/C0466.00_01_14_07.Still004.jpeg" alt="The Drop Character Still">
+              </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous Media">←</button>
+            <button class="slider-btn next" aria-label="Next Media">→</button>
+            <div class="slider-dots"></div>
+          </div>
+          <div class="work-meta">
+            <div class="work-tag-row">
+              <span class="work-role">Director • DP • Editor • Producer</span>
+              <span class="work-year">2025</span>
+            </div>
+            <h3 class="work-title">THE DROP — Streets Echo</h3>
+            <p class="work-desc">
+              Elevating a fashion release beyond product promotion by building a cinematic world around anticipation, exclusivity, and silent power. A striking brand film turning the concept of a "drop" into an experience built around mystery, energy, and identity.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 04: AHEAD OF THEM — Eazikial (Hidden Initially) -->
+        <div class="work-card work-hidden-item">
+          <div class="project-media-slider js-slider" data-interval="4000">
+            <div class="media-slides-container">
+              <div class="media-item active">
+                <iframe 
+                  src="https://www.youtube.com/embed/wCMxP2cgZDY?si=FjbSAXSOid2xaZIw&start=2" 
+                  title="AHEAD OF THEM — Eazikial" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  referrerpolicy="strict-origin-when-cross-origin" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+              <div class="media-item">
+                <img src="media/ahead of them/MAIN SEQUENCE.00_00_02_16.Still001.jpeg" alt="Ahead of Them Still 1">
+              </div>
+              <div class="media-item">
+                <img src="media/ahead of them/MAIN SEQUENCE.00_00_10_15.Still006.jpeg" alt="Ahead of Them Still 2">
+              </div>
+              <div class="media-item">
+                <img src="media/ahead of them/MAIN SEQUENCE.00_00_27_16.Still002.jpeg" alt="Ahead of Them Still 3">
+              </div>
+              <div class="media-item">
+                <img src="media/ahead of them/MAIN SEQUENCE.00_00_57_03.Still004.jpeg" alt="Ahead of Them Still 4">
+              </div>
+              <div class="media-item">
+                <img src="media/ahead of them/MAIN SEQUENCE.00_01_27_09.Still003.jpeg" alt="Ahead of Them Still 5">
+              </div>
+              <div class="media-item">
+                <img src="media/ahead of them/MAIN SEQUENCE.00_02_17_03.Still005.jpeg" alt="Ahead of Them Still 6">
+              </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous Media">←</button>
+            <button class="slider-btn next" aria-label="Next Media">→</button>
+            <div class="slider-dots"></div>
+          </div>
+          <div class="work-meta">
+            <div class="work-tag-row">
+              <span class="work-role">Director • DP • Editor • Producer</span>
+              <span class="work-year">2026</span>
+            </div>
+            <h3 class="work-title">AHEAD OF THEM — Eazikial</h3>
+            <p class="work-desc">
+              A visually reflective journey exploring faith, resilience, vulnerability, and the artist's internal state. An intimate, performance-driven visual translating the song’s emotional themes into a restrained cinematic experience.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project 05: WHERE THE DUST BREATHES (Hidden Initially) -->
+        <div class="work-card work-hidden-item">
+          <div class="project-media-slider js-slider" data-interval="5000">
+            <div class="media-slides-container">
+              <div class="media-item active">
+                <iframe 
+                  src="https://www.youtube.com/embed/YaC-xrGIlRw?si=I5_oTv5KlyAbib9a" 
+                  title="WHERE THE DUST BREATHES" 
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                  referrerpolicy="strict-origin-when-cross-origin" 
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+            <button class="slider-btn prev" aria-label="Previous Media">←</button>
+            <button class="slider-btn next" aria-label="Next Media">→</button>
+            <div class="slider-dots"></div>
+          </div>
+          <div class="work-meta">
+            <div class="work-tag-row">
+              <span class="work-role">Director • DP • Editor • Producer</span>
+              <span class="work-year">2025</span>
+            </div>
+            <h3 class="work-title">WHERE THE DUST BREATHES</h3>
+            <p class="work-desc">
+              Capturing the quiet rhythm of rural life in Doma, documenting its people, surroundings, traditions, and the beauty found in everyday moments. An intimate portrait of home and place preserving the character of a community often unseen beyond its borders.
+            </p>
+            <span class="work-award">★ Winner — NTA TVC Audience Choice Award</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Toggle Button to view remaining 2 projects -->
+      <div style="text-align: center; margin-top: 48px;">
+        <button class="btn btn-outline" id="toggleWorkBtn" onclick="toggleWorkArchive()">
+          View All 5 Projects ↓
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Behind The Scenes (Clean Photo-Only Archive - 30 Stills) -->
+  <section id="bts" class="bts-section">
+    <div class="container">
+      <div class="section-header-flex" style="margin-bottom: 24px;">
+        <div>
+          <div class="section-eyebrow">The Process & Archive</div>
+          <h2 class="section-heading" style="margin-bottom: 6px;">Behind the Lens & On Set</h2>
+          <p style="color: var(--text-muted); font-size: 0.95rem; font-weight: 300;">
+            A visual documentation of camera rigging, lighting setups, talent direction, and field production across Nigeria.
+          </p>
+        </div>
+      </div>
+
+      <!-- Main Visual Grid (Shows first 8 BTS photos, remaining 22 hidden initially) -->
+      <div class="bts-archive-grid" id="btsArchiveGrid">
+        
+        <!-- Batch 1: Primary Curated Stills (Visible) -->
+        <div class="bts-thumb" onclick="openLightbox(0)">
+          <img src="media/bts/_MG_7870-Edit.JPG" alt="BTS 1" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(1)">
+          <img src="media/bts/_MG_7875-Edit.JPG" alt="BTS 2" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(2)">
+          <img src="media/bts/_MG_7876-Edit.JPG" alt="BTS 3" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(3)">
+          <img src="media/bts/_MG_7882-Edit.JPG" alt="BTS 4" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(4)">
+          <img src="media/bts/_MG_7884-Edit.JPG" alt="BTS 5" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(5)">
+          <img src="media/bts/_MG_7888-Edit.JPG" alt="BTS 6" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(6)">
+          <img src="media/bts/_MG_7891-Edit.JPG" alt="BTS 7" loading="lazy">
+        </div>
+        <div class="bts-thumb" onclick="openLightbox(7)">
+          <img src="media/bts/_MG_7894-Edit.JPG" alt="BTS 8" loading="lazy">
+        </div>
+
+        <!-- Batch 2: Extended Production Stills (Hidden) -->
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(8)">
+          <img src="media/bts/_MG_7897-Edit.JPG" alt="BTS 9" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(9)">
+          <img src="media/bts/_MG_7898-Edit.JPG" alt="BTS 10" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(10)">
+          <img src="media/bts/_MG_7904-Edit.JPG" alt="BTS 11" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(11)">
+          <img src="media/bts/_MG_7905-Edit.JPG" alt="BTS 12" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(12)">
+          <img src="media/bts/_MG_7915-Edit.JPG" alt="BTS 13" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(13)">
+          <img src="media/bts/_MG_7917-Edit.JPG" alt="BTS 14" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(14)">
+          <img src="media/bts/_MG_7921-Edit.JPG" alt="BTS 15" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(15)">
+          <img src="media/bts/_MG_7922-Edit.JPG" alt="BTS 16" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(16)">
+          <img src="media/bts/_MG_7927-Edit.JPG" alt="BTS 17" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(17)">
+          <img src="media/bts/_MG_7928-Edit.JPG" alt="BTS 18" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(18)">
+          <img src="media/bts/_MG_7929-Edit.JPG" alt="BTS 19" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(19)">
+          <img src="media/bts/_MG_7931-Edit.JPG" alt="BTS 20" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(20)">
+          <img src="media/bts/_MG_7932-Edit.JPG" alt="BTS 21" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(21)">
+          <img src="media/bts/_MG_7937-Edit.JPG" alt="BTS 22" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(22)">
+          <img src="media/bts/_MG_7938-Edit.JPG" alt="BTS 23" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(23)">
+          <img src="media/bts/_MG_7952-Edit.JPG" alt="BTS 24" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(24)">
+          <img src="media/bts/_MG_7954-Edit.JPG" alt="BTS 25" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(25)">
+          <img src="media/bts/_MG_7957-Edit.JPG" alt="BTS 26" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(26)">
+          <img src="media/bts/_MG_7959-Edit.JPG" alt="BTS 27" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(27)">
+          <img src="media/bts/IMG_5021.JPG" alt="BTS 28" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(28)">
+          <img src="media/bts/IMG_5035.JPG" alt="BTS 29" loading="lazy">
+        </div>
+        <div class="bts-thumb bts-hidden-item" onclick="openLightbox(29)">
+          <img src="media/bts/IMG_6269.JPG" alt="BTS 30" loading="lazy">
+        </div>
+
+      </div>
+
+      <!-- Toggle Button -->
+      <div style="text-align: center; margin-top: 36px;">
+        <button class="btn btn-outline" id="toggleBtsBtn" onclick="toggleBtsArchive()">
+          View All 30 Production Stills ↓
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full-Screen Cinema Lightbox Modal -->
+  <div class="cinema-lightbox" id="cinemaLightbox" onclick="closeLightboxOnBackdrop(event)">
+    <div class="lightbox-close" onclick="closeLightbox()">×</div>
+    <div class="lightbox-counter" id="lightboxCounter">1 / 30</div>
+    
+    <button class="lightbox-nav-btn prev" onclick="navigateLightbox(-1)" aria-label="Previous Photo">←</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="BTS Fullscreen Frame">
+    </div>
+    <button class="lightbox-nav-btn next" onclick="navigateLightbox(1)" aria-label="Next Photo">→</button>
+  </div>
+
+  <!-- Press & Publications Section -->
+  <section id="press" class="press-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Recognition & Media</div>
+        <h2 class="section-heading">Editorial Features & Publications</h2>
+      </div>
+
+      <div class="publication-container">
+        <div class="publication-viewer-card js-slider" data-interval="5000">
+          
+          <div class="publication-slide active">
+            <img src="media/Publication/IMG_6773.PNG" alt="Workplace Running Nigeria Magazine Cover">
+            <div class="publication-footer-tag">
+              <div class="pub-title">Workplace Running Nigeria</div>
+              <div class="pub-sub">Official Magazine Cover Feature</div>
+            </div>
+          </div>
+
+          <div class="publication-slide">
+            <img src="media/Publication/IMG_6774.PNG" alt="Editorial Profile Jeremiah Ogoshi">
+            <div class="publication-footer-tag">
+              <div class="pub-title">Founder & CEO Spotlight</div>
+              <div class="pub-sub">Executive Editorial Profile</div>
+            </div>
+          </div>
+
+          <div class="publication-slide">
+            <img src="media/Publication/IMG_6775.PNG" alt="Cinematography Article Spread">
+            <div class="publication-footer-tag">
+              <div class="pub-title">The Art of Storytelling</div>
+              <div class="pub-sub">Full Interview & Career Retrospective</div>
+            </div>
+          </div>
+
+          <div class="publication-slide">
+            <img src="media/Publication/IMG_6776.PNG" alt="Magazine In-Depth Feature">
+            <div class="publication-footer-tag">
+              <div class="pub-title">Cinematography in Focus</div>
+              <div class="pub-sub">Technical & Creative Philosophy Spread</div>
+            </div>
+          </div>
+
+          <div class="publication-slide">
+            <img src="media/Publication/IMG_6777.PNG" alt="On Location Spread">
+            <div class="publication-footer-tag">
+              <div class="pub-title">Production & Impact</div>
+              <div class="pub-sub">On-Set Documentary Spread</div>
+            </div>
+          </div>
+
+          <button class="slider-btn prev" aria-label="Previous Publication Page">←</button>
+          <button class="slider-btn next" aria-label="Next Publication Page">→</button>
+          <div class="slider-dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Personal Engagements Section -->
+  <section id="offerings">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">Capabilities</div>
+        <h2 class="section-heading">Personal Engagements</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <h3>Commercial & Narrative Directing</h3>
+          <p>Cinematography and visual direction for music videos, commercials, documentaries, short films, and narrative productions.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <h3>Executive Creative Direction</h3>
+          <p>Developing visual concepts, treatments, cinematographic approaches, and creative direction for screen-based projects.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <h3>Speaking & Masterclasses</h3>
+          <p>Speaking on cinematography, filmmaking, visual storytelling, documentary production, and the creative process.</p>
+        </div>
+
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <h3>Advisory & Consulting</h3>
+          <p>Creative and production guidance for emerging filmmakers and creative teams—from concept and pre-production through execution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Executive Booking -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div>
+          <h2>Available Globally for Directing & Advisory</h2>
+          <p>Based in Jos & Abuja, Nigeria. Open for commercial commissions, narrative screen work, and festival engagements worldwide.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:ogoshijeremiah@gmail.com" class="contact-link">
+            <span>Email Directly</span>
+            <strong>ogoshijeremiah@gmail.com →</strong>
+          </a>
+          <a href="https://wa.me/2349058944266" target="_blank" class="contact-link">
+            <span>Direct WhatsApp</span>
+            <strong>+234 905 894 4266 →</strong>
+          </a>
+          <a href="https://youtube.com/@jazzy_media_productions?si=8lr2OJGE8SJXjEoB" target="_blank" class="contact-link">
+            <span>Jazzy Media Productions</span>
+            <strong>Watch on YouTube →</strong>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-flex">
+        <div>© 2026 Ogoshi Jeremiah Ogiri. All rights reserved.</div>
+        <div class="social-links">
+          <a href="https://www.instagram.com/dir.jazzy_?igsi=MTV5Zmw3Y3ZhaHp4Mg==" target="_blank">Instagram</a>
+          <a href="https://www.linkedin.com/in/jeremiah-ogoshi-779a183bb" target="_blank">LinkedIn</a>
+          <a href="https://x.com/itz_jazzy181?s=11" target="_blank">X (Twitter)</a>
+          <a href="https://youtube.com/@jazzy_media_productions?si=8lr2OJGE8SJXjEoB" target="_blank">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- --------------------------------------------------
+       JAVASCRIPT: MOBILE NAV, SLIDERS, TOGGLES, & LIGHTBOX
+       -------------------------------------------------- -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 0. Mobile Navigation Drawer Toggle
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const navLinks = document.getElementById('navLinks');
+
+      if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isOpen = navLinks.classList.toggle('open');
+          mobileMenuBtn.setAttribute('aria-expanded', isOpen);
+          mobileMenuBtn.innerHTML = isOpen ? '×' : '☰';
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            navLinks.classList.remove('open');
+            mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            mobileMenuBtn.innerHTML = '☰';
+          });
+        });
+      }
+
+      // 1. Initialize all per-card media sliders (Works & Publications)
+      const sliders = document.querySelectorAll('.js-slider');
+
+      sliders.forEach(slider => {
+        const slides = slider.querySelectorAll('.media-item, .publication-slide');
+        const prevBtn = slider.querySelector('.slider-btn.prev');
+        const nextBtn = slider.querySelector('.slider-btn.next');
+        const dotsContainer = slider.querySelector('.slider-dots');
+        const intervalTime = parseInt(slider.getAttribute('data-interval')) || 4500;
+
+        if (slides.length <= 1) {
+          if (prevBtn) prevBtn.style.display = 'none';
+          if (nextBtn) nextBtn.style.display = 'none';
+          if (dotsContainer) dotsContainer.style.display = 'none';
+          return;
+        }
+
+        if (prevBtn) prevBtn.style.display = 'flex';
+        if (nextBtn) nextBtn.style.display = 'flex';
+
+        let currentIndex = 0;
+        let timer = null;
+        let isPaused = false;
+        let touchStartX = 0;
+        let touchEndX = 0;
+
+        if (dotsContainer) {
+          dotsContainer.innerHTML = '';
+          slides.forEach((_, idx) => {
+            const dot = document.createElement('div');
+            dot.classList.add('slider-dot');
+            if (idx === 0) dot.classList.add('active');
+            dot.addEventListener('click', (e) => {
+              e.stopPropagation();
+              goToSlide(idx);
+              resetTimer();
+            });
+            dotsContainer.appendChild(dot);
+          });
+        }
+
+        function goToSlide(index) {
+          slides[currentIndex].classList.remove('active');
+          if (dotsContainer) {
+            const dots = dotsContainer.querySelectorAll('.slider-dot');
+            if (dots[currentIndex]) dots[currentIndex].classList.remove('active');
+          }
+
+          currentIndex = (index + slides.length) % slides.length;
+
+          slides[currentIndex].classList.add('active');
+          if (dotsContainer) {
+            const dots = dotsContainer.querySelectorAll('.slider-dot');
+            if (dots[currentIndex]) dots[currentIndex].classList.add('active');
+          }
+        }
+
+        function nextSlide() {
+          goToSlide(currentIndex + 1);
+        }
+
+        function prevSlide() {
+          goToSlide(currentIndex - 1);
+        }
+
+        const containsVideo = slider.querySelector('iframe') !== null;
+
+        function startTimer() {
+          if (containsVideo) return;
+          stopTimer();
+          timer = setInterval(() => {
+            if (!isPaused) nextSlide();
+          }, intervalTime);
+        }
+
+        function stopTimer() {
+          if (timer) clearInterval(timer);
+        }
+
+        function resetTimer() {
+          stopTimer();
+          startTimer();
+        }
+
+        if (nextBtn) {
+          nextBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            nextSlide();
+            resetTimer();
+          });
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            prevSlide();
+            resetTimer();
+          });
+        }
+
+        slider.addEventListener('mouseenter', () => { isPaused = true; });
+        slider.addEventListener('mouseleave', () => { 
+          if (!containsVideo) {
+            isPaused = false; 
+          }
+        });
+
+        slider.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+          if (containsVideo) {
+            isPaused = true;
+            stopTimer();
+          }
+        }, { passive: true });
+
+        slider.addEventListener('touchend', (e) => {
+          touchEndX = e.changedTouches[0].screenX;
+          if (touchStartX - touchEndX > 45) {
+            nextSlide();
+            resetTimer();
+          } else if (touchEndX - touchStartX > 45) {
+            prevSlide();
+            resetTimer();
+          }
+        }, { passive: true });
+
+        startTimer();
+      });
+
+      // 2. Initialize BTS Lightbox Data
+      const thumbs = document.querySelectorAll('.bts-thumb img');
+      btsImages = Array.from(thumbs).map(img => {
+        return {
+          src: img.getAttribute('src')
+        };
+      });
+    });
+
+    // 3. Archive Toggles (Work & BTS)
+    function toggleWorkArchive() {
+      const hiddenItems = document.querySelectorAll('.work-hidden-item');
+      const btn = document.getElementById('toggleWorkBtn');
+      const isExpanded = btn.getAttribute('data-expanded') === 'true';
+
+      if (isExpanded) {
+        hiddenItems.forEach(el => el.style.display = 'none');
+        btn.innerHTML = 'View All 5 Projects ↓';
+        btn.setAttribute('data-expanded', 'false');
+      } else {
+        hiddenItems.forEach(el => el.style.display = 'flex');
+        btn.innerHTML = 'Show Less ↑';
+        btn.setAttribute('data-expanded', 'true');
+      }
+    }
+
+    function toggleBtsArchive() {
+      const hiddenItems = document.querySelectorAll('.bts-hidden-item');
+      const btn = document.getElementById('toggleBtsBtn');
+      const isExpanded = btn.getAttribute('data-expanded') === 'true';
+
+      if (isExpanded) {
+        hiddenItems.forEach(el => el.style.display = 'none');
+        btn.innerHTML = 'View All 30 Production Stills ↓';
+        btn.setAttribute('data-expanded', 'false');
+      } else {
+        hiddenItems.forEach(el => el.style.display = 'block');
+        btn.innerHTML = 'Show Less ↑';
+        btn.setAttribute('data-expanded', 'true');
+      }
+    }
+
+    // 4. BTS Lightbox Logic
+    let currentLightboxIndex = 0;
+    let btsImages = [];
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxContent();
+      const modal = document.getElementById('cinemaLightbox');
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      const modal = document.getElementById('cinemaLightbox');
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function closeLightboxOnBackdrop(e) {
+      if (e.target.id === 'cinemaLightbox') {
+        closeLightbox();
+      }
+    }
+
+    function navigateLightbox(direction) {
+      currentLightboxIndex = (currentLightboxIndex + direction + btsImages.length) % btsImages.length;
+      updateLightboxContent();
+    }
+
+    function updateLightboxContent() {
+      const item = btsImages[currentLightboxIndex];
+      const img = document.getElementById('lightboxImg');
+      const counter = document.getElementById('lightboxCounter');
+
+      if (item) {
+        img.src = item.src;
+        counter.innerText = `${currentLightboxIndex + 1} / ${btsImages.length}`;
+      }
+    }
+
+    // Lightbox Keyboard Navigation
+    document.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('cinemaLightbox');
+      if (modal && modal.classList.contains('active')) {
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowRight') navigateLightbox(1);
+        if (e.key === 'ArrowLeft') navigateLightbox(-1);
+      }
+    });
+  </script>
+
+</body>
+</html>
